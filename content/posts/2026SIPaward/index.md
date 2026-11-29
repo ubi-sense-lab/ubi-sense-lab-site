@@ -1,5 +1,5 @@
 +++
-date = '2026-11-29T17:56:48+09:00'
+date = '2026-11-29T10:56:48+09:00'
 draft = false
 title = '2026/11/29 スポーツ情報処理研究会SIP賞'
 featured_image = "images/IMG_9341.jpg"
